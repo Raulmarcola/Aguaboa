@@ -19,6 +19,79 @@ header{
     justify-content: flex-end;
 }
 
+footer{
+    height: 100px;
+    width: 100%;
+    background-color: #4169F1;
+    color: #FFFFFF;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario{
+    background-color: #4169F1;
+    width: 90%;
+    margin: 150px auto;
+    border-radius: 10px;
+    color: #FFFFFF;
+}
+
+.formulario h2{
+    text-align: center;
+}
+
+form{
+    text-align: center;
+    width: 90%;
+    margin: auto;
+}
+
+input{
+    border: none;
+    border-radius: 5px;
+    box-shadow: none;
+}
+
+input[type=reset], input[type=submit]{
+    width: 80%;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+input[type=reset]:focus,input[type=submit]:focus{
+    font-size: 17px;
+}
+
+input[type=submit]:focus{
+    background-color: #0c8b00;
+}
+
+input[type=reset]{
+    background-color: #b1b1b1;
+}
+
+input[type=submit]{
+    margin-top: 10px;
+    background-color: #0ea500;
+    color: #fff;
+}
+
+label{
+    display: block;
+}
+
+.campo{
+    padding: 25px 0 ;
+}
+
+.banner{
+    width: 100%;
+    height: auto;
+}
+
 .barraMenu{
     display: none;
 }
@@ -65,5 +138,20 @@ header{
 
 /*Desktop*/
 @media screen and (min-width: 1024px){
+    input[type=reset]:hover,input[type=submit]:hover{
+        font-size: 17px;
+    }
     
+    input[type=submit]:hover{
+        background-color: #0c8b00;
+    }
+
+    .formulario{
+        width: 60%;
+    }
+
+    input{
+        width: 70%;
+        padding: 10px 0;
+    }
 }

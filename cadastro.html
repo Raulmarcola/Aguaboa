@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aguaboa</title>
+    <link rel="stylesheet" href="estilos.css" type="text/css">
+</head>
+<body>
+    <header>
+        <nav class="barraMenu">
+            <a href="cadastro.html" class="menuOp">Cadastro</a>
+            <a href="produtos.html" class="menuOp">Produtos</a>
+            <a href="quemSomos.html" class="menuOp">Sobre Nós</a>
+            <a href="home.html" class="menuOp">Home</a>
+        </nav>
+        <img src="./src/menu.png" alt="Três linhas que representam um menu" class="menuImg">
+    </header>
+    <main>
+        <section class="formulario">
+            <h2>Formulário Para Cadastro</h2>
+            <form action="processaDados.py" method="post" enctype="application/x-www-form-urlencoded">
+                
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" name="nome" id="nome" required maxlength="100" minlength="3">
+                </div>
+
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" maxlength="40" minlength="3">
+                </div>
+
+                <div class="campo">
+                    <label for="endereco">Endereço</label>
+                    <input type="text" name="endereco" id="endereco" required maxlength="100" minlength="3">
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="text" name="telefone" id="telefone" required maxlength="13" minlength="11" placeholder="ex: 00 12345-6789">
+                </div>
+
+                <input type="submit" name="enviar" value="Cadastrar">
+                <input type="reset" name="resetar" value="Apagar">
+
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Desenvolvido por Raul Marçola</p>
+    </footer>
+</body>
+</html>
